@@ -1,0 +1,8 @@
+local.properties
+.gradle/
+build/
+.idea/
+*.iml
+.DS_Store
+hs_err_pid*.log
+.kotlin/

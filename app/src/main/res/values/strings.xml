@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mobile Agent</string>
+    <string name="service_description">Lets Mobile Agent read the screen and tap/type in other apps to carry out tasks you ask for by voice.</string>
+</resources>
